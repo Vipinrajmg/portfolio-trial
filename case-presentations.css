@@ -1,0 +1,82 @@
+.case-presentation {
+  --case-accent: #48604f;
+  --case-wash: #e0e9dc;
+}
+.case-presentation .studio-contents { border-bottom: 2px solid var(--case-accent); }
+.case-presentation .studio-contents a { color: var(--case-accent); }
+.case-presentation .studio-placeholder { background: var(--case-wash); }
+.case-perspective {
+  background: var(--case-wash);
+  border-inline-start: 3px solid var(--case-accent);
+  margin-top: 1.5rem;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.case-perspective p { max-width: 68ch; }
+.case-presentation .studio-steps { margin-top: 1.25rem; }
+.case-presentation .studio-steps li::before { color: var(--case-accent); }
+.case-presentation #ux-review .studio-columns { grid-template-columns: minmax(0, 46rem); }
+.case-presentation[data-case="onetouch"] { --case-accent: #445d37; --case-wash: #e1ead7; }
+[data-case="onetouch"] .studio-steps { grid-template-columns: 1fr; gap: 0; }
+[data-case="onetouch"] .studio-steps li {
+  position: relative;
+  padding-inline-start: 4rem;
+  border-width: 0 0 1px;
+  border-radius: 0;
+  background: transparent;
+}
+[data-case="onetouch"] .studio-steps li::before { position: absolute; left: 1rem; top: 1.2rem; }
+.case-presentation[data-case="story-locator"] { --case-accent: #315f55; --case-wash: #dcebe2; }
+[data-case="story-locator"] #screens .studio-frame:first-child .studio-placeholder {
+  background-color: var(--case-wash);
+  background-image: linear-gradient(#315f5522 1px, transparent 1px), linear-gradient(90deg, #315f5522 1px, transparent 1px);
+  background-size: 2rem 2rem;
+}
+.case-presentation[data-case="nature-nest"] { --case-accent: #51612f; --case-wash: #e7edd8; }
+[data-case="nature-nest"] #screens .studio-frame { max-width: 16rem; }
+[data-case="nature-nest"] #screens .studio-placeholder { aspect-ratio: 4 / 6; border-radius: 1.5rem; }
+.case-presentation[data-case="storystudio"] { --case-accent: #395778; --case-wash: #dde8ee; }
+[data-case="storystudio"] #screens {
+  background: #14253a;
+  color: #f3f6fa;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+}
+[data-case="storystudio"] #screens .studio-frame span { color: #d6e2ef; }
+[data-case="storystudio"] #screens .studio-placeholder { aspect-ratio: 1.85; }
+.case-presentation[data-case="streamvault"] { --case-accent: #305d75; --case-wash: #ddebf1; }
+[data-case="streamvault"] #screens .studio-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+[data-case="streamvault"] #screens .studio-frame:last-child { grid-column: 1 / -1; }
+[data-case="streamvault"] #screens .studio-frame:last-child .studio-placeholder { aspect-ratio: 2.25; }
+.case-presentation[data-case="forma"] { --case-accent: #4c5965; --case-wash: #e1e8eb; }
+[data-case="forma"] #wireframes {
+  background: #e1e8eb;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+}
+[data-case="forma"] #wireframes .project-wireframe { border-top-color: #627686; }
+.case-presentation[data-case="studioprompter"] { --case-accent: #8b4938; --case-wash: #f0e6df; }
+[data-case="studioprompter"] #screens .studio-frame:nth-child(3) .studio-placeholder { aspect-ratio: 16 / 7; }
+[data-case="studioprompter"] .studio-steps li { border-top: 3px solid var(--case-accent); }
+.case-presentation[data-case="careflow"] { --case-accent: #38615b; --case-wash: #dfece7; }
+[data-case="careflow"] #ux-review { background: var(--case-wash); padding-inline: clamp(1rem, 4vw, 3rem); }
+[data-case="careflow"] .studio-steps li { background: transparent; border-radius: 0; border-width: 0 0 1px; }
+.case-presentation[data-case="avora"] { --case-accent: #0e5a5f; --case-wash: #dcebe8; }
+[data-case="avora"] #screens .studio-frame:last-child { border-top: 2px solid #b49f79; padding-top: 1rem; }
+.case-presentation[data-case="hotel-booking"] { --case-accent: #8b4a39; --case-wash: #f0e6db; }
+[data-case="hotel-booking"] #screens .studio-frame { max-width: 17rem; }
+[data-case="hotel-booking"] #screens .studio-placeholder { aspect-ratio: 9 / 15; border-radius: 1.5rem; }
+
+@media (min-width: 760px) {
+  [data-case="story-locator"] #screens .studio-gallery { grid-template-columns: 1.5fr 1fr 1fr; }
+  [data-case="story-locator"] #screens .studio-frame:first-child { grid-row: span 2; }
+  [data-case="story-locator"] #screens .studio-frame:first-child .studio-placeholder { aspect-ratio: 4 / 5; }
+  [data-case="nature-nest"] #screens .studio-gallery, [data-case="hotel-booking"] #screens .studio-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  [data-case="storystudio"] #screens .studio-gallery { grid-template-columns: 1fr 1.25fr; }
+  [data-case="streamvault"] #screens .studio-gallery, [data-case="avora"] #screens .studio-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  [data-case="avora"] #screens .studio-frame:last-child { grid-column: 1 / -1; }
+  [data-case="avora"] #screens .studio-frame:last-child .studio-placeholder { aspect-ratio: 3; }
+  [data-case="forma"] #screens .studio-gallery { grid-template-columns: 1.35fr 1fr; }
+  [data-case="studioprompter"] #screens .studio-frame:nth-child(3) { grid-column: 1 / -1; }
+  [data-case="careflow"] #workflow .studio-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  [data-case="streamvault"] #screens .studio-gallery { grid-template-columns: 1fr; }
+}

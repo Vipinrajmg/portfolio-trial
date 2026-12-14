@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e8efe3">
+  <meta name="description" content="A macOS research workspace that uses Apple Intelligence on-device to organise evidence, draft findings and prepare reports.">
+  <title>UX Research Studio | Vipin Raj MG</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../hotel-booking/case-study.css">
+  <link rel="stylesheet" href="../project-process.css">
+  <link rel="stylesheet" href="studio.css">
+  <script src="../app.js" defer></script>
+  <script src="../project-carousel.js" defer></script>
+  <script src="prototype.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell topbar case-topbar">
+  <a class="brand" href="../">Vipin Raj MG</a>
+  <a class="case-back" href="../#work">Back to selected work</a>
+</header>
+<main class="shell" id="main">
+  <section class="case-hero" aria-labelledby="case-title">
+    <div>
+      <p class="eyebrow">Independent macOS project · On-device Apple Intelligence</p>
+      <h1 id="case-title">UX Research Studio</h1>
+      <p class="case-intro">A macOS research workspace that uses Apple Intelligence on-device to organise evidence, draft findings and prepare reports.</p>
+      <a class="pill work-action" href="#screens">Try the interactive prototype</a>
+    </div>
+    <figure class="project-case-art">
+      <img src="../assets/ux-research-chapter.webp" alt="UX Research Studio interface mockup">
+      <figcaption>Concept preview</figcaption>
+    </figure>
+  </section>
+  <nav class="studio-contents" data-sticky-nav aria-label="Case study chapters">
+    <a href="#on-device-ai">Apple Intelligence</a>
+    <a href="#context">Design context</a>
+    <a href="#workflow">Workflow</a>
+    <a href="#wireframes">Wireframes</a>
+    <a href="#screens">Interactive prototype</a>
+    <a href="#review">UX review</a>
+  </nav>
+
+  <section class="section studio-chapter" id="on-device-ai" aria-labelledby="ai-title">
+    <div class="studio-heading">
+      <p class="eyebrow">Apple Intelligence</p>
+      <h2 id="ai-title">Research assistance that runs on the Mac</h2>
+      <p>I built UX Research Studio around Apple’s on-device model. It helps organise interview evidence and draft synthesis without sending that material to ChatGPT or another cloud AI provider.</p>
+    </div>
+    <div class="studio-columns">
+      <article><h3>From recording to evidence</h3><p>Apple’s Speech framework handles transcription on-device. Apple Intelligence then helps classify evidence and recover relevant excerpts. Researchers can check suggested speaker roles against the recording before confirming them.</p></article>
+      <article><h3>From evidence to a first draft</h3><p>Apple’s Foundation Models framework helps group evidence into themes and draft outputs such as research summaries, user flows and design recommendations. Findings stay linked to sources so the researcher can review the output before sharing it.</p></article>
+    </div>
+    <p class="studio-note">AI assistance requires a supported Mac with Apple Intelligence available. When it isn’t available, researchers can review and organise the material manually.</p>
+  </section>
+
+  <section class="section studio-chapter" id="context" aria-labelledby="context-title">
+    <div class="studio-heading">
+      <p class="eyebrow">Design context</p>
+      <h2 id="context-title">From research notes to a report</h2>
+      <p>I started building UX Research Studio for macOS to bring research material, synthesis and reporting into one offline workspace. The design centres on a question researchers face when they share a finding: where did it come from?</p>
+    </div>
+    <div class="studio-columns">
+      <article><h3>Who it’s for</h3><p>UX researchers and product designers who need to organise interviews, observations and other study material, then explain what they learned to a team.</p></article>
+      <article><h3>Design goal</h3><p>Keep each finding connected to the excerpts that support it so researchers can verify the evidence while writing and reviewing a report.</p></article>
+    </div>
+  </section>
+
+  <section class="section studio-chapter" id="workflow" aria-labelledby="workflow-title">
+    <div class="studio-heading">
+      <h2 id="workflow-title">How a study moves through the app</h2>
+      <p>Follow a study from its original recordings and transcripts to findings you can trace back to evidence, then export a PDF.</p>
+    </div>
+    <ol class="studio-steps">
+      <li><h3>Set up the study</h3><p>Open a study workspace and bring in interviews, transcripts, observations and supporting material. The evidence library gives each source a place in the study.</p></li>
+      <li><h3>Capture excerpts</h3><p>Review the transcript or notes, select a useful excerpt and apply a tag. Keep the excerpt tied to its source so it can be read in context later.</p></li>
+      <li><h3>Build findings</h3><p>Group related excerpts into themes and link the relevant evidence to a finding. Open the source again when you need to check the wording or revisit the context.</p></li>
+      <li><h3>Review and share</h3><p>Bring the findings into a report, check that each claim has supporting evidence and prepare the report for sharing.</p></li>
+    </ol>
+    <aside class="studio-example" aria-labelledby="example-title">
+      <h3 id="example-title">Example · Reviewing a checkout interview</h3>
+      <dl>
+        <div><dt>Evidence</dt><dd>“I only saw the delivery charge at the last step.”</dd></div>
+        <div><dt>Tag</dt><dd>Delivery cost visibility</dd></div>
+        <div><dt>Draft finding</dt><dd>Review when delivery charges first appear in checkout. Open the original transcript to check the context before reporting the finding.</dd></div>
+      </dl>
+      <p class="studio-note">Illustrative example with fictional research material.</p>
+    </aside>
+  </section>
+
+  <section class="section studio-chapter" id="wireframes" aria-labelledby="wireframes-title">
+    <div class="studio-heading">
+      <h2 id="wireframes-title">Information architecture &amp; wireframes</h2>
+      <p>The study is the top-level workspace. Evidence and transcripts support analysis, and findings connect that work to the report.</p>
+    </div>
+    <div class="architecture-root">Study workspace</div>
+    <ul class="architecture-branches"><li>Evidence library</li><li>Transcripts &amp; notes</li><li>Findings</li><li>Reports</li></ul>
+    <figure class="process-block">
+      <h3>Three-panel workspace</h3>
+      <ul class="project-wireframe"><li>Evidence library</li><li>Transcript &amp; selected excerpt</li><li>Linked finding &amp; source</li></ul>
+      <figcaption>Illustrative wireframe of the evidence review workspace.</figcaption>
+    </figure>
+    <div class="studio-gallery">
+      <figure class="studio-frame"><div class="studio-placeholder">Wireframe space</div><figcaption><strong>Study workspace</strong><span>Library navigation, source view and synthesis panel.</span></figcaption></figure>
+      <figure class="studio-frame"><div class="studio-placeholder">Wireframe space</div><figcaption><strong>Findings &amp; report</strong><span>Finding structure, linked evidence and report layout.</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section studio-chapter" id="screens" aria-labelledby="screens-title">
+    <div class="studio-heading">
+      <p class="eyebrow">Interactive prototype</p>
+      <h2 id="screens-title">From the Dashboard to a PDF report</h2>
+      <p>Click through a fictional hotel-booking study. Start with <strong>Continue</strong> on the Dashboard, then open the transcript, review a finding and preview the report.</p>
+    </div>
+    <div id="studio-prototype" class="studio-prototype" aria-label="UX Research Studio interactive prototype">
+      <noscript><p>The interactive controls require JavaScript. The Workflow chapter above describes the same study process.</p></noscript>
+    </div>
+    <p class="studio-note">This interactive recreation uses fictional study content. It does not show real participant material or run Apple Intelligence in your browser.</p>
+  </section>
+
+  <section class="section studio-chapter" id="review" aria-labelledby="review-title">
+    <div class="studio-heading">
+      <h2 id="review-title">UX review</h2>
+      <p>The key interaction is moving between a claim and the research material behind it. The three-panel layout is designed to keep both visible during synthesis.</p>
+    </div>
+    <div class="studio-columns">
+      <article><h3>Proposed test</h3><p>Give a UX practitioner a sample study. Ask them to find the source behind a finding, read the surrounding context and return to the report.</p></article>
+      <article><h3>What to observe</h3><p>Can they identify the right source without help? Note where they hesitate, whether they see enough context and whether they return to the right place.</p></article>
+    </div>
+  </section>
+</main>
+<section class="shell section related-work" aria-labelledby="related-work-title">
+  <div class="related-heading">
+    <div><p class="eyebrow">Keep exploring</p><h2 id="related-work-title">More selected work</h2></div>
+    <div class="related-actions"><a class="inline-link" href="../#work">View all work</a><button type="button" class="related-arrow" data-related-prev aria-label="Show previous projects" disabled><span aria-hidden="true">←</span></button><button type="button" class="related-arrow" data-related-next aria-label="Show next projects"><span aria-hidden="true">→</span></button></div>
+  </div>
+  <div class="related-viewport" data-related-viewport tabindex="0" aria-label="Project cards; swipe or scroll horizontally">
+    <div class="related-track">
+      <a class="related-card" href="../hotel-booking/">
+        <img src="../assets/voyastay-hero-reference.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Voyastay</strong><small>Hotel booking · UX case study</small></span>
+      </a>
+      <a class="related-card" href="../avora/">
+        <img src="../assets/avora-preview.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Avora Bank</strong><small>Responsive banking · UI design</small></span>
+      </a>
+      <a class="related-card" href="../onetouch/">
+        <img src="../assets/onetouch.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>OneTouch</strong><small>Admin portal · Web and iPad</small></span>
+      </a>
+      <a class="related-card" href="../nature-nest/">
+        <img src="../assets/nature-nest.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Nature Nest</strong><small>Nature discovery · Mobile UI</small></span>
+      </a>
+      <a class="related-card" href="../story-locator/">
+        <img src="../assets/story-locator.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Story Locator</strong><small>Place-based storytelling · Personal project</small></span>
+      </a>
+      <a class="related-card" href="../storystudio/">
+        <img src="../assets/storystudio.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>StoryStudio</strong><small>Story development · iOS concept</small></span>
+      </a>
+      <a class="related-card" href="../streamvault/">
+        <img src="../assets/streamvault.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>StreamVault</strong><small>Media library · Product concept</small></span>
+      </a>
+      <a class="related-card" href="../forma/">
+        <img src="../assets/forma.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>FORMA</strong><small>3D creative workspace · Product concept</small></span>
+      </a>
+      <a class="related-card" href="../studioprompter/">
+        <img src="../assets/studioprompter.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>StudioPrompter</strong><small>Script workflow · Product concept</small></span>
+      </a>
+      <a class="related-card" href="../careflow/">
+        <img src="../assets/careflow.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>CareFlow</strong><small>Care coordination · Product concept</small></span>
+      </a>
+    </div>
+  </div>
+</section>
+<footer class="site-footer" id="contact">
+  <div class="shell site-footer-inner">
+    <div class="footer-main">
+      <div class="footer-signoff">
+        <p class="eyebrow">Have a project in mind?</p>
+        <h2>Let’s make it<br><em>thoughtful.</em></h2>
+        <a class="footer-email" href="https://www.linkedin.com/in/vipinrajmg/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Get in touch</span></a>
+      </div>
+      <div class="footer-details">
+        <p class="footer-name">Vipin Raj MG</p><p class="footer-role">Product designer · Dublin, Ireland</p>
+        <nav class="footer-nav" aria-label="Footer navigation"><a href="../#work">Selected work</a><a href="../#resume">Experience</a><a href="../#about">About</a><a href="#top">Back to top</a></nav>
+        <nav class="footer-socials" aria-label="Social profiles">
+          <a href="https://www.linkedin.com/in/vipinrajmg/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 10v9"/></svg><span>LinkedIn</span></a>
+          <a href="https://www.behance.net/mgvipinraj" aria-label="Behance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h8a3 3 0 0 1 0 6H3zm0 6h9a3.5 3.5 0 0 1 0 7H3zm13-5h5m-6 7h7a3.5 3.5 0 0 0-7 0Zm0 0a3.5 3.5 0 0 0 6 2"/></svg><span>Behance</span></a>
+          <a href="https://www.instagram.com/mgvipinraj/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram</span></a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span class="current-year">2026</span> Vipin Raj MG</span><span>Designed with care in Dublin</span></div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+.nature-prototype {
+  display: block;
+  width: 100%;
+  height: clamp(28rem, 54vw, 46rem);
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: #eff4eb;
+}
+.nature-prototype-action { margin-top: .85rem; }

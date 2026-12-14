@@ -1,0 +1,26 @@
+.avora-art {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: #f8faf7;
+}
+.avora-art img { height: auto; }
+.avora-detail {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.5rem, 6vw, 5rem);
+}
+.avora-detail h2, .avora-flow h2 { font-size: clamp(2.3rem, 4.4vw, 4.35rem); }
+.avora-detail p, .avora-flow p, .avora-breakpoints dd { color: var(--muted); }
+.avora-breakpoints { margin: 2rem 0 0; }
+.avora-breakpoints div { border-top: 1px solid var(--line); padding-block: 1rem; }
+.avora-breakpoints dt { font-weight: 650; }
+.avora-breakpoints dd { margin: .3rem 0 0; }
+.avora-flow .avora-art { margin-top: 1.5rem; overflow-x: auto; }
+.avora-flow img { min-width: 46rem; }
+.explore-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.explore-card[href="../hotel-booking/"] img { object-position: right; }
+@media (max-width: 680px) {
+  .avora-detail, .explore-grid { grid-template-columns: minmax(0, 1fr); }
+}
